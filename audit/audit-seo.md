@@ -83,3 +83,8 @@ Le SEO ne bouge pas. L'utilité est qu'il sert surtout à décrire clairement la
 
 J'ai ajouté un alt. alt="Illustration d’un bouquet de fleurs roses, jaunes et blanches dans un pot vert" à la page ce qui a fait passer mon SEO à 100%
 Je vais donc corriger toutes les autres étapes mais je pourrais pas voir si ca modifier le SEO.
+
+
+## Performances
+
+Mes performances étaient uniquement à 81 et en cahngenant l'image 
