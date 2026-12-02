@@ -54,10 +54,14 @@
 
 - Le numéro diffère dans la même page : la section `Nous joindre` affiche `02 54 78 12 30` (`tel:+33254781230`), tandis que le pied de page affiche `02 54 00 00 00` (`tel:+33254000000`).En regardant les autres pages j'ai vu que le numéro de réservation de la page Ateliers est aussi `02 54 00 00 00` ; il faut confirmer lequel est celui de la boutique.
 - La meta description est générique : `Bienvenue sur le site de Fleurs Roussel.` Elle ne présente pas les coordonnées, horaires ou l'adresse de la boutique.
+- Deux titres <h1> apparaissent dans le HTML
+
 
 ### Page mentions légales
 
 - La meta description est générique : `Bienvenue sur le site de Fleurs Roussel.` Elle ne résume pas le contenu des mentions légales.
+- Deux titres <h1> apparaissent dans le HTML
+
 
 ## Correction
 
