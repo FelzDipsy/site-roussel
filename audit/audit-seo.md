@@ -30,10 +30,10 @@
 
 ### Page bouquets
 
-- Le <ul id="liste-bouquets" class="mt-8 grid gap-8 sm:grid-cols-2 lg:grid-cols-3"></ul> est vide. 
-- <title>Fleurs Roussel</title> est trop générique : il ne précise pas que cette page présente les bouquets.
+- Le `<ul id="liste-bouquets" class="mt-8 grid gap-8 sm:grid-cols-2 lg:grid-cols-3"></ul>` est vide.
+- `<title>Fleurs Roussel</title>` est trop générique : il ne précise pas que cette page présente les bouquets.
 - La meta description est générique : `Bienvenue sur le site de Fleurs Roussel.` Elle ne décrit pas le catalogue.
-- Il y a toujours plusieurs <h1>
+- Il y a toujours plusieurs `<h1>`.
 
 ### Page ateliers
 
